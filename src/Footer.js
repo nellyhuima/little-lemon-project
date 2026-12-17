@@ -1,6 +1,8 @@
+import './App.css';
+
 function Footer() {
     return(
-        <>
+        <div className='footer'>
             <div>
                 <p>Logo image</p>
             </div>
@@ -33,7 +35,7 @@ function Footer() {
                     </ul>
                 </div>
             </div>
-        </>
+        </div>
     )
 }
 

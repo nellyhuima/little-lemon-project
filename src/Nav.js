@@ -1,23 +1,26 @@
-import { ReactComponent as Logo } from './icons_assets/Logo.svg';
+import './App.css';
 
 function Nav() {
     return(
-        <>
+        <nav>
             <div>
-                <Logo />
+                <img src="/logo.svg" alt='Little Lemon logo' className='nav-logo' />
             </div>
             <div>
-                <ul>
-                    <a href='Home'><li>Home</li></a>
-                    <a href='About'><li>About</li></a>
-                    <a href='Menu'><li>Menu</li></a>
-                    <a href='Reservations'><li>Reservations</li></a>
-                    <a href='OrderOnline'><li>Order Online</li></a>
-                    <a href='LogIn'><li>Log In</li></a>
+                <ul className='nav-links'>
+                    <li><a href='Home'>Home</a></li>
+                    <li><a href='About'>About</a></li>
+                    <li><a href='Menu'>Menu</a></li>
+                    <li><a href='Reservations'>Reservations</a></li>
+                    <li><a href='OrderOnline'>Order Online</a></li>
+                    <li><a href='LogIn'>Log In</a></li>
                 </ul>
             </div>
-        </>
+        </nav>
     )
 }
+
+
+
 
 export default Nav;

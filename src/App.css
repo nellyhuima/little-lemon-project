@@ -1,0 +1,193 @@
+
+:root {
+  --font-body: 'Karla', sans-serif;
+  --font-heading: 'Markazi Text', serif;
+}
+
+body {
+  font-family: var(--font-body);
+}
+
+h1, h2, h3 {
+  font-family: var(--font-heading);
+}
+
+nav {
+    display: flex;
+    flex-direction: row; /* mobile: stacked */
+    justify-content: center;
+    gap: 5cm;
+    height: 3.5cm;
+    align-items: center;
+}
+
+.nav-links {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    width: 15cm;
+    list-style-type: none;
+}
+
+nav ul li a {
+    color: #495E57;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:active {
+    color: #F4CE14;
+}
+
+nav ul li a:hover {
+    color: #F4CE14;
+}
+
+Header {
+    background-color: #495E57;
+    display: flex;
+    width: 100%;
+    align-items: center;
+    margin-bottom: 5cm;
+}
+
+.desc {
+    width: 10cm;
+    padding-left: 7.5cm;
+    padding-top: 1.5cm;
+    padding-bottom: 1.5cm;
+}
+
+Header h1 {
+    color: #F4CE14;
+    font-size: 64px;
+    font-weight: 100;
+    margin: 0;
+}
+
+Header h2 {
+    color: #EDEFEE;
+    font-size: 40px;
+    font-weight: 100;
+    margin: 0;
+}
+
+Header p {
+    color: #EDEFEE;
+    font-size: 18px;
+}
+
+Header button {
+    border-radius: 16px;
+    padding: 1cm;
+    color: #495E57;
+    font-size: 24px;
+    background-color: #F4CE14;
+    font-weight: bold;
+    border-style: none;
+}
+
+Header img {
+    border-radius: 16px;
+    width: 400px;
+    height: 550px;
+    position: absolute;
+    top: 20%;
+    right: 300px;
+}
+
+Main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.heading {
+    display: flex;
+    width: 65%;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.heading h1 {
+    font-size: 64px;
+    font-weight: 100;
+}
+
+.heading button {
+    border-radius: 16px;
+    padding: 1cm;
+    color: #495E57;
+    font-size: 24px;
+    background-color: #F4CE14;
+    font-weight: bold;
+    border-style: none;
+    height: 2.5cm;
+}
+
+.specials {
+    display: flex;
+    width: 65%;
+    justify-content: space-between;
+}
+
+.firstSpec {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 8cm;
+    border-radius: 16px;
+    overflow: hidden;
+    background-color: #EDEFEE;
+}
+
+.foodDesc {
+    padding: 15px;
+}
+
+.foodDesc h4 {
+    margin: 0;
+    padding-top: 20px;
+    font-size: large;
+}
+
+.foodDescTitle {
+    display: flex;
+    justify-content: space-between;
+}
+
+.secondSpec {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 8cm;
+    border-radius: 16px;
+    overflow: hidden;
+    background-color: #EDEFEE;
+}
+
+.thirdSpec {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 8cm;
+    border-radius: 16px;
+    overflow: hidden;
+    background-color: #EDEFEE;
+}
+
+.firstSpec img {
+    width: 10cm;
+}
+
+.secondSpec img {
+    width: 10cm;
+}
+
+.thirdSpec img {
+    width: 8.3cm;
+}
+
+.footer {
+    background-color: red;
+}
