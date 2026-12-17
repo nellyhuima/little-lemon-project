@@ -2,7 +2,7 @@ function Main() {
     return(
         <main>
             <div className="heading">
-                <h1>This weeks specials</h1>
+                <h1>This weeks specials!</h1>
                 <button>Online menu</button>
             </div>
             <div className="specials">
@@ -11,7 +11,7 @@ function Main() {
                     <div className="foodDesc">
                         <div className="foodDescTitle">
                             <h4>Greek Salad</h4>
-                            <h4> $ 12.99</h4>
+                            <h4 className="price"> $ 12.99</h4>
                         </div>
                         <p>Lorem ipsum dolor sit amet, consectetur a
                             dipiscing elit. Vestibulum facilisis ut velit at consequat.
@@ -25,7 +25,7 @@ function Main() {
                     <div className="foodDesc">
                         <div className="foodDescTitle">
                             <h4>Bruchetta</h4>
-                            <h4>$ 5.99</h4>
+                            <h4 className="price">$ 5.99</h4>
                         </div>
                         <p>Lorem ipsum dolor sit amet, consectetur a
                             dipiscing elit. Vestibulum facilisis ut velit at consequat.
@@ -39,7 +39,7 @@ function Main() {
                     <div className="foodDesc">
                         <div className="foodDescTitle">
                             <h4>Lemon dessert</h4>
-                            <h4>$ 5.00</h4>
+                            <h4 className="price">$ 5.00</h4>
                         </div>
                         <p>Lorem ipsum dolor sit amet, consectetur a
                             dipiscing elit. Vestibulum facilisis ut velit at consequat.

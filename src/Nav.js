@@ -4,7 +4,7 @@ function Nav() {
     return(
         <nav>
             <div>
-                <img src="/logo.svg" alt='Little Lemon logo' className='nav-logo' />
+                <img src="/logo.svg" alt='Little Lemon logo' className='nav-logo'/>
             </div>
             <div>
                 <ul className='nav-links'>

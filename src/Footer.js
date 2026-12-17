@@ -4,22 +4,22 @@ function Footer() {
     return(
         <div className='footer'>
             <div>
-                <p>Logo image</p>
+                <img src='/icons_assets/Logo.svg' alt='logo'/>
             </div>
-            <div>
-                <div>
-                    <h3>Doormat Navigation</h3>
+            <div className='footerCont'>
+                <div className='footerNav'>
+                    <h2>Doormat Navigation</h2>
                     <ul>
-                        <li>Home</li>
-                        <li>About</li>
-                        <li>Menu</li>
-                        <li>Reservations</li>
-                        <li>Order Online</li>
-                        <li>Log In</li>
+                        <li><a href='Home'>Home</a></li>
+                        <li><a href='About'>About</a></li>
+                        <li><a href='Menu'>Menu</a></li>
+                        <li><a href='Reservations'>Reservations</a></li>
+                        <li><a href='OrderOnline'>Order Online</a></li>
+                        <li><a href='LogIn'>Log In</a></li>
                     </ul>
                 </div>
                 <div>
-                    <h3>Contact</h3>
+                    <h2>Contact</h2>
                     <ul>
                         <li>Address</li>
                         <li>Phone Number</li>
@@ -27,11 +27,11 @@ function Footer() {
                     </ul>
                 </div>
                 <div>
-                    <h3>Social Media Links</h3>
+                    <h2>Social Media Links</h2>
                     <ul>
-                        <li>Instagram</li>
-                        <li>Facebook</li>
-                        <li>X</li>
+                        <li><a href='https://www.instagram.com/'>Instagram</a></li>
+                        <li><a href='https://www.facebook.com/'>Facebook</a></li>
+                        <li><a href='https://x.com/'>X</a></li>
                     </ul>
                 </div>
             </div>
