@@ -284,8 +284,243 @@ Main {
     margin: 0;
 }
 
-
-
 .footerCont ul li a:active, .footerCont ul li:active, .footerCont ul li a:hover, .footerCont ul li:hover {
     color: #F4CE14;
+}
+
+.reservation {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    background-color: #495E57;
+    padding: 5cm;
+}
+
+.resInfo {
+    display: flex;
+    flex-direction: column;
+    width: 10cm;
+    padding-right: 5cm;
+}
+
+.resInfo h1 {
+    color: #F4CE14;
+    font-size: 64px;
+    font-weight: 100;
+    margin: 0;
+}
+
+.resInfo p {
+    color: #EDEFEE;
+}
+
+.resQuiz {
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    justify-content: end;
+}
+
+.DateTime p, .Diners p, .seatPref p, .commets p, .resCanc p, .comments p {
+    display: flex;
+    justify-content: end;
+    color: #EDEFEE;
+}
+
+.DateTime, .Diners, .seatPref, .comments, .resCanc {
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+}
+
+.resCanc button {
+    background-color: #F4CE14;
+    color: #EDEFEE;
+    width: 100px;
+    padding: 10px;
+    border-radius: 16px;
+    margin: 2px;
+}
+
+/* Large monitors */
+@media (min-width: 1921px) {
+    .desc { margin-left: calc((100% - 1920px) / 2); }
+    Header img { right: calc((100% - 1920px) / 2 + 250px); }
+    .heading, .specials { max-width: 1250px; }
+}
+
+/* Tablets and small screens */
+@media (max-width: 1023px) {
+    img { max-width: 100%; }
+
+    nav {
+        flex-direction: column;
+        gap: 16px;
+        height: auto;
+        padding: 20px 16px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 24px;
+        width: 100%;
+        padding: 0;
+        margin: 0;
+    }
+
+    Header {
+        flex-direction: column;
+        text-align: center;
+        margin-bottom: 48px;
+        padding: 32px 0;
+    }
+
+    .desc {
+        box-sizing: border-box;
+        width: 100%;
+        max-width: 600px;
+        padding: 0 24px;
+    }
+
+    Header img {
+        position: static;
+        width: min(85%, 400px);
+        height: auto;
+        aspect-ratio: 8 / 11;
+        object-fit: cover;
+        margin-top: 32px;
+    }
+
+    .heading {
+        width: 90%;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px;
+        margin-bottom: 32px;
+        text-align: center;
+    }
+
+    .heading h1 { margin: 0; }
+    .heading button { height: auto; padding: 16px 32px; }
+
+    .specials {
+        width: 90%;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 24px;
+    }
+
+    .firstSpec, .secondSpec, .thirdSpec { width: min(100%, 340px); }
+
+    .firstSpec img, .secondSpec img, .thirdSpec img {
+        width: 100%;
+        height: 230px;
+        object-fit: cover;
+    }
+
+    .Reviews {
+        margin-top: 48px;
+        padding: 32px 16px;
+        text-align: center;
+    }
+
+    .testamonials {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 24px;
+    }
+
+    .TestOne, .TestTwo, .TestThree {
+        box-sizing: border-box;
+        width: min(100%, 320px);
+        margin: 0;
+        padding: 24px;
+        align-items: center;
+    }
+
+    .testamonials p { width: auto; }
+
+    .Backstory {
+        flex-direction: column;
+        padding: 32px 16px;
+        gap: 24px;
+    }
+
+    .BackstoryDesc {
+        box-sizing: border-box;
+        width: 100%;
+        max-width: 600px;
+        margin: 0;
+        padding: 0 8px;
+    }
+
+    .backstoryImgs {
+        align-items: center;
+        width: 100%;
+        gap: 16px;
+    }
+
+    .A, .B {
+        position: static;
+        width: min(100%, 400px);
+        height: auto;
+        aspect-ratio: 7 / 5;
+        object-fit: cover;
+    }
+
+    .footer { padding: 0 16px; }
+
+    .footerCont {
+        flex-wrap: wrap;
+        gap: 32px;
+        width: 100%;
+    }
+}
+
+/* Phones */
+@media (max-width: 600px) {
+    Header h1, .heading h1, .TestHeader, .BackstoryDesc h1 { font-size: 44px; }
+    Header h2 { font-size: 30px; }
+    Header button { padding: 16px 32px; margin-top: 16px; font-size: 20px; }
+    .heading button { font-size: 18px; }
+
+    .footerCont {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footerCont ul, .footerCont ul li a, .footerCont h2 { align-items: center; }
+}
+
+/* Center everything, footer logo above the footer nav */
+@media (max-width: 1023px) {
+    body { text-align: center; }
+
+    Main, .Reviews, .firstSpec, .secondSpec, .thirdSpec {
+        align-items: center;
+    }
+
+    .foodDescTitle {
+        justify-content: center;
+        flex-wrap: wrap;
+        column-gap: 16px;
+    }
+
+    .footer, .footerCont {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* works whether the logo is bare or wrapped in a div/link */
+    .footer > img, .footer > :has(img),
+    .footerCont > img, .footerCont > :has(img) {
+        order: -1;
+    }
+
+    .footerNav, .footerCont ul, .footerCont ul li a, .footerCont h2 {
+        align-items: center;
+    }
 }
