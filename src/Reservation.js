@@ -1,4 +1,21 @@
+import { useReducer } from "react";
+import BookingForm from "./BookingForm";
+
+export const initializeTimes = () => [
+    "17:00", "18:00", "19:00", "20:00", "21:00", "22:00",
+];
+
+export const updateTimes = (state, action) => {
+  switch (action.type) {
+    case "UPDATE_TIMES":
+      return initializeTimes();
+    default:
+      return state;
+  }
+};
+
 function Reservation() {
+    const [availableTimes, dispatch] = useReducer(updateTimes, [], initializeTimes);
   return (
     <div className="reservation">
         <div className="resInfo">
@@ -10,32 +27,7 @@ function Reservation() {
         </div>
 
         <div className="resForm">
-            <form onSubmit={(e) => { e.preventDefault(); alert('Reservation received!'); }}>
-            <div className="resQuiz">
-                <div className="DateTime">
-                    <p>Date & time</p>
-                    <label><input type="date" required/></label>
-                    <label><input type="time" required/></label>
-                </div>
-                <div className="Diners">
-                    <p>Amount of diners</p>
-                    <label><input type="number" min={1} required/></label>
-                </div>
-                <div className="seatPref">
-                    <p>Seating preference</p>
-                    <label>Indoors<input type="checkbox"/></label>
-                    <label>Outdoors<input type="checkbox"/></label>
-                </div>
-                <div className="comments">
-                    <p>Additional information</p>
-                    <label><input type="text"/></label>
-                </div>
-                <div className="resCanc">
-                    <button type="submit">Reserve</button>
-                    <button type="reset">Cancel</button>
-                </div>
-            </div>
-            </form>
+            <BookingForm availableTimes={availableTimes} dispatch={dispatch} />
         </div>
     </div>
   );

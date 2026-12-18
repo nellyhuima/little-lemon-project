@@ -326,6 +326,7 @@ Main {
     display: flex;
     justify-content: end;
     color: #EDEFEE;
+    margin: 0;
 }
 
 .DateTime, .Diners, .seatPref, .comments, .resCanc {
@@ -336,7 +337,8 @@ Main {
 
 .resCanc button {
     background-color: #F4CE14;
-    color: #EDEFEE;
+    color: #495E57;
+    font-weight: bold;
     width: 100px;
     padding: 10px;
     border-radius: 16px;
